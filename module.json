@@ -1,8 +1,8 @@
 {
   "id": "apply-self-effects-5e",
   "title": "Apply Self Effects DnD5e",
-  "description": "A module which allows a GM to interact with effects on rolled items from chat.",
-  "version": "2.0.1",
+  "description": "A module which automatically applies effects with range self to character actors.",
+  "version": "3.0.0",
   "authors": [
     {
       "name": "Andrew Krigline",
@@ -12,20 +12,22 @@
       "patreon": "ElfFriend_DnD"
     }
   ],
-  "scripts": [
-    "./scripts/apply-self-effects-5e.js"
-  ],
+  "scripts": ["./scripts/apply-self-effects-5e.js"],
   "relationships": {
-    "systems": [{
-      "id": "dnd5e",
-      "type": "system",
-      "compatibility": {
-        "minimum": "2.0.0"
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "5.0.4",
+          "verified": "5.1.10"
+        }
       }
-    }]
+    ]
   },
   "compatibility": {
-    "minimum": 10
+    "minimum": 13,
+    "verified": 13
   },
   "url": "https://github.com/ElfFriend-DnD/foundryvtt-apply-self-effects-5e",
   "bugs": "https://github.com/ElfFriend-DnD/foundryvtt-apply-self-effects-5e/issues",

@@ -15,8 +15,6 @@ https://user-images.githubusercontent.com/7644614/150699144-1c5a63b7-a98d-42f0-a
 
 ## Compatibility
 
-Requires More Hooks 5e
-
 Super Charged by:
 - [Temporary Effects as Token Statuses](https://github.com/ElfFriend-DnD/foundryvtt-temp-effects-as-statuses)
 - [Item Effects to Chat](https://github.com/ElfFriend-DnD/foundryvtt-item-effects-to-chat-5e)
