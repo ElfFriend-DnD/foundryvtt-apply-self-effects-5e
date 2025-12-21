@@ -111,7 +111,7 @@ class ApplySelfEffects5e {
   }
 }
 
-Hooks.on("ready", async () => {
+Hooks.on("init", async () => {
   console.log(`${ApplySelfEffects5e.MODULE_NAME} | Initializing ${ApplySelfEffects5e.MODULE_TITLE}`);
 
   // initialize item hooks
